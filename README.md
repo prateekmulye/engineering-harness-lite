@@ -1,5 +1,5 @@
 # Engineering Harness Lite
-A clean, project-scoped Codex starter. No Agilent data, integrations, external actions, or automatic deployment. Compare [Agent Jig](https://github.com/prateekmulye/agentjig), [Blender GPU MCP](https://github.com/prateekmulye/blender-gpu-mcp), and [Spec Kit](https://github.com/github/spec-kit/blob/main/docs/integrations/codex.md/). Spec Kit is useful for specs and tasks; use this smaller role-and-gate layer by itself first. None is certified for your employer.
+A clean, project-scoped Codex starter. No company data, integrations, external actions, or automatic deployment. Compare [Agent Jig](https://github.com/prateekmulye/agentjig), [Blender GPU MCP](https://github.com/prateekmulye/blender-gpu-mcp), and [Spec Kit](https://github.com/github/spec-kit/blob/main/docs/integrations/codex.md/). Spec Kit is useful for specs and tasks; use this smaller role-and-gate layer by itself first. None is certified for your employer.
  
 ## Start here
 1. After your employer approves the intended tooling and data scope, unpack into a fresh directory. Inspect every file. Open that directory as a Codex project in the approved account. Leave network off and external connectors disconnected for the synthetic pilot. Use the supported client sandbox and approval settings; don't assume instructions enforce permissions.
